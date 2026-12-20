@@ -1,0 +1,6 @@
+What I Learned About GitHub
+1. A GitHub repository is a place where we can store and manage project files.
+2. A branch allows us to work on changes separately without directly affecting the main branch.
+3. A pull request is used to propose changes from one branch to another branch.
+4. After reviewing a pull request, we can merge the changes into the main branch.
+5. GitHub helps developers work together and manage project versions.
